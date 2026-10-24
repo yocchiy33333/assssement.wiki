@@ -8,5 +8,4 @@
 ### 診断結果の詳細
 [診断結果の詳細はこちら](Results)
 ### これは h3 タグです。
-[こちらのリンクから遊べます。]
-(https://yocchiy33333.github.io/assssement/)
+[こちらのリンクから遊べます。](https://yocchiy33333.github.io/assssement/)
